@@ -1,0 +1,287 @@
+
+/* ORGANIZAÇÃO DOS JOGOS */
+h1 {
+    color: #0400fa;
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-transform: uppercase
+    text-shadow: 0 0 15px rgba(76, 201, 240, 0.55);
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+nav {
+    background: linear-gradient(125deg, #001a4d, #003791, #0070d1, #002366);
+    padding: 32px;
+
+    display: flex;
+    gap: 30px;  
+}
+
+nav a {
+    color: #f5f5f5;
+    font-size: x-large;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #0096d1;
+}
+.galeria-scroll {
+    width: 85%;
+    height: 45vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border: 5px inset #040a13;
+    border-radius: 12px;
+    padding: 10px;
+    background: #f5f5f5;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* CADA JOGO */
+
+.jogo {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 15px;
+    background: white;
+    border-radius: 15px;
+}
+
+/* IMAGENS DOS JOGOS */
+
+.jogo img {
+    width: 160px;
+    display: block;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.jogo img:hover {
+    transform: scale(1.05);
+}
+
+/* TEXTOS DOS JOGOS */
+
+.descricao {
+    font-family: Arial, Helvetica, sans-serif;
+    flex: 1;
+}
+
+.descricao h2 {
+    margin-bottom: 12px;
+    color: #003791;
+}
+
+.descricao p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+/* LINK DE COMPRA */
+
+.descricao a {
+    display: inline-block;
+    background: #003791;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.descricao a:hover {
+    background: #0070d1;
+    color: white;
+}
+
+/* BARRA DE ROLAGEM */
+
+.galeria-scroll::-webkit-scrollbar {
+    width: 10px;
+}
+
+.galeria-scroll::-webkit-scrollbar-thumb {
+    background: #003791;
+    border-radius: 20px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+    background: linear-gradient(125deg, #001a4d, #003791, #0070d1, #002366);
+    padding: 32px;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: large;
+}
+
+nav a:hover {
+    color: rgb(5, 200, 235);
+}
+
+.logo {
+    color: #0400fa;
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.conteudo {
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+    border: inset 5px #003791;
+    border-radius: 15px;
+    background-color: #f5f5f5;
+}
+
+.conteudo h2 {
+    color: #003791;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.conteudo p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.banner {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.banner img {
+    width: 300px;
+    border-radius: 15px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* MENU */
+
+nav {
+    background: linear-gradient(125deg, #001a4d, #003791, #0070d1, #002366);
+    padding: 32px;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: large;
+}
+
+nav a:hover {
+    color: rgb(5, 200, 235);
+}
+
+/* TITULO */
+
+.logo {
+    color: #0400fa;
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTEUDO */
+
+.conteudo {
+    width: 80%;
+    margin: auto;
+    padding: 30px;
+    border: inset 5px #003791;
+    border-radius: 15px;
+    background-color: #f5f5f5;
+}
+
+.conteudo h2 {
+    color: #003791;
+    margin-bottom: 15px;
+    margin-top: 25px;
+}
+
+.conteudo p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* FORMULARIO */
+
+form label {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 12px;
+    border: 2px solid #003791;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    background: #003791;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0070d1;
+}
+
